@@ -19,6 +19,11 @@
    * “Free” Games/Apps
    * Cosmetics, paywall to functionality, pay-to-win
 
+# 5.1 Actions
+1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
+
+2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
+
 # 5.2 Notes
 * Based on socioeconomic and geographic demographics
 * In some countries
