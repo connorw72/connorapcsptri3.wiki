@@ -41,3 +41,13 @@
   * Internet used to protect government
   * High level of surveillance to protect government
 
+# 5.2 Actions
+1. How does someone empower themself in a digital world?
+* People empower themselves in a digital world because they are given access to better technologies than in the real world. You get lots of power in the digital world all while sitting down at your chair on your computer. People can empower themselves in a digital world by putting themselves in places where they cannot be harmed. Whether it be through their knowledge of coding, or the fact that they are behind a keyboard and cannot be harmed, people can easily empower themselves in a digital world. They can say what they want with little to no risk and create whatever they want if they have the knowledge. They can spread information or hide information.
+
+2. How does someone that is empowered help someone that is not empowered? Describe something you could do at Del Norte HS.
+* Someone that is empowered can help someone that is not empowered by reaching out to them and doing what you can to support them. Whether it be words of advice or offering some of your knowledge, someone that is not empowered can slowly become empowered. If you let someone who is not empowered do what you do and experience what you experience, you can empower them. All they need is a helping hand. Here at Del Norte HS, I can help empower some of the freshman who want to play football. I have been in the program for 3 years in an empowered position of Varsity. At my position, I can talk to the freshmen and help them out if they do not feel empowered.
+
+3. Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
+I do not believe that paper or red tape blocks digital empowerment. There is little you can do to truly block stuff on the internet and digitally. Nobody with technology follows rules or would prefer to do something by hand. There are such barriers at Del Norte, such as when you are blocked from a website. There are rules that do not permit certain websites to be viewed on a school computer, but there are ways around this barrier such as VPNs. These barriers hardly exist anywhere else other than schools and maybe some work places, because out in the real world digital objects have all the power.
+
