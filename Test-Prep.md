@@ -1,4 +1,4 @@
-# 5.1
+# 5.1 Notes
 * Accelerometer:
     * Automobile industry drove price down
     * Used for airbag deployment and lateral movement detection
@@ -18,3 +18,12 @@
 * Microtransactions
    * “Free” Games/Apps
    * Cosmetics, paywall to functionality, pay-to-win
+
+# 5.2 Notes
+* Based on socioeconomic and geographic demographics
+* In some countries
+  * Computers are not common in rural areas
+  * Only small number of websites
+  * Internet used to protect government
+  * High level of surveillance to protect government
+
