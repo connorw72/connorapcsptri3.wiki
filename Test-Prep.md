@@ -31,6 +31,7 @@
   * Can be a source of bullying where people can type behind a keyboard.
 
 2. Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
+* I believe that dopamine issues are real. When you find something that you enjoy or makes you happy, it is easy to become addicted and continue to want this feeling or do whatever makes you feel this way. This addiction must come from something in our bodies, which activate these feelings and can only be activated by these specific activities. Yes, dopamine does impact my personal study and success in High School. While good grades at school can be as source of dopamine, doing homework and studying for tests is not. Other activities such as watching youtube or going on your phone and texting friends give dopamine. So, it is easy to get distracted and only do these activities and not be as productive as you possibly can be.
 
 # 5.2 Notes
 * Based on socioeconomic and geographic demographics
