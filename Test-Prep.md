@@ -51,3 +51,37 @@
 3. Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
 * I do not believe that paper or red tape blocks digital empowerment. There is little you can do to truly block stuff on the internet and digitally. Nobody with technology follows rules or would prefer to do something by hand. There are such barriers at Del Norte, such as when you are blocked from a website. There are rules that do not permit certain websites to be viewed on a school computer, but there are ways around this barrier such as VPNs. These barriers hardly exist anywhere else other than schools and maybe some work places, because out in the real world digital objects have all the power.
 
+# 5.3 Notes
+* Netflix
+  * Explicit Data 
+    * Name, address
+  * Implicit Data
+    * When you watch
+    * What you watch
+    * Style of show
+  * Bias 
+   * Exclusives featured ahead of most
+* Software can be biased
+  * Casual vs Sweaty
+  * Youtube Kids
+  * Facebook vs Instagram vs Snapchat/Tik Tok
+  * WeChat/KakaoTalk
+
+# 5.4 Notes
+* Kaggle
+  * Courses in visualizations, TensorFlow, AI, machine learning
+  * Competitions
+  * Notebooks
+* Distrivuted Computing
+  * Donate spare computing power to help calculations
+* Spotify
+  * Collaborative playlists
+  * Algorithm
+  * Metadata write in
+* Crowdfunding
+  * Kickstarter
+  * IndieGoGo
+* BlockChain
+
+
+
