@@ -67,6 +67,8 @@
   * Facebook vs Instagram vs Snapchat/Tik Tok
   * WeChat/KakaoTalk
 
+# 5.3 Actions
+
 # 5.4 Notes
 * Kaggle
   * Courses in visualizations, TensorFlow, AI, machine learning
@@ -83,5 +85,8 @@
   * IndieGoGo
 * BlockChain
 
+# 5.4 Actions
+1. CompSci has 150 principles students. Describe a crowdsource idea and how you might initiate it in our environment?
 
+2. What about Del Norte crowdsourcing? Could your final project be better with crowdsourcing?
 
