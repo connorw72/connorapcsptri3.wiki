@@ -69,8 +69,9 @@
 
 # 5.3 Actions
 * Thoughts on Video
-  * 
-  * 
+  * .
+  * .
+
 # 5.4 Notes
 * Kaggle
   * Courses in visualizations, TensorFlow, AI, machine learning
