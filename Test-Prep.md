@@ -69,8 +69,8 @@
 
 # 5.3 Actions
 * Thoughts on Video
-  * .
-  * .
+  * The owner of the computer believes this is somewhat intentional. He is calling out HP as a brand and saying that they are racist as the facetracking feature does not work for him. He believes this is because of his skin color, and makes it clear that he blames HP for this not working on him. This likely happened because the facetracking algorithm used had not encountered his color of skin before. It was only accustomed to certain skin tones that the programmer put in, so it may not have been incorporated to track him. This is harmful because it does not allow this man to use this feature that others can. It was not intended to be a harmful or exclusive feature, but the programming was faulty. It ended up excluding people of darker skin tones and harming them in not following them with the face tracker. It should be corrected because this product was purchased with the intention of using this feature as part of it. It should be corrected to give people what they paid for. To produce a better outcome more work and testing must be put into this facetracking algorithm.
+ 
 
 # 5.4 Notes
 * Kaggle
@@ -90,6 +90,8 @@
 
 # 5.4 Actions
 1. CompSci has 150 principles students. Describe a crowdsource idea and how you might initiate it in our environment?
+  * All principles classes happen after break. A crowdsource idea could be to find out what the majority of CompSci principles students do during break. Upon coming into class, they can be asked what they did for break that day. This data can be kept, and monitored to figure out what activities are mostly done during break.
 
 2. What about Del Norte crowdsourcing? Could your final project be better with crowdsourcing?
+  * Del Norte crowdsourcing would include using students throughout the school to gain knowledge and data. My final project could be better with crowdsourcing, as they could input what could be improved, or different features to add. Crowdsourcing helps to reduce bias and make projects better overall by incorporating more features and improvements that please users. Pleasing the users is all that is needed when coding something. Using crowdsourcing to find what users want would be very beneficial for the final project.
 
