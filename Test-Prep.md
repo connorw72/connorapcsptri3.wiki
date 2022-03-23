@@ -96,6 +96,24 @@
   * Del Norte crowdsourcing would include using students throughout the school to gain knowledge and data. My final project could be better with crowdsourcing, as they could input what could be improved, or different features to add. Crowdsourcing helps to reduce bias and make projects better overall by incorporating more features and improvements that please users. Pleasing the users is all that is needed when coding something. Using crowdsourcing to find what users want would be very beneficial for the final project.
 
 # 5.5 Notes
+* Intellectual property (IP)
+  * A work or invention that is the result of creativity to which one has rights
+* Copyright
+  * Protects IP and keeps anyone from using it
+  * Plagiarism: Presenting material as your own
+  * Legal ways to use material
+     * Creative Commons
+     * Open source
+     * Open access
+* Creative Commons
+  * Provides free licenses that tells others how you want your creations to be used
+* Open source
+  * Programs made freely available for anyone to use and may be redistributed and modified
+* Open Access
+  * Online research output free of any and all restrictions on access and free of many restrictions on use, such as copyright or license restrictions
+* Digital Divide:
+  * Unequal distribution of access to technology
+
 
 # 5.5 Actions
 1. When you create a GitHub repository it requests a license type. Review the license types in relationship to this Tech Talk and make some notes in GitHub pages.
@@ -103,5 +121,28 @@
 * For the individual project I chose the MIT License. This is a very flexible license that allows others to use the work, as long as it is cited that it came from you. This is the best as it allows others to use the work, which I am fine with, but I still get credit for the work that I have done.
 
 # 5.6 Notes
+* Personally Identifiable information (PII): Information specific 
+to individual
+  * Social security number
+  * Age
+  * Mailing address
+  * Used to enhance a user’s online experience
+  * Can be exploited if protections are ignored
+* Lots of risks to privacy as your activity is recorded and kept in data
+* Information put on the internet does not go away
+* Phishing
+  * An attempt to trick a user into providing personal information, like usernames and passwords
+* Phising emails look like they are from a company that you know
+  * Bank
+  * Credit card company
+  * Social networking site
+* Clicking on a link or opening an attachment can install a virus or a bad website
+* Keylogger
+* Rogue Access Point:
+  * A wireless network that can give unauthorized access to secure networks
+* Authentication measures are strong passwords and multi-factor authentication
+* Protects devices and information from unauthorized access
+* Create strong passwords have requirements to make them more complex/secure
+
 
 # 5.6 Actions
