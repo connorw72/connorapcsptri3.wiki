@@ -95,3 +95,13 @@
 2. What about Del Norte crowdsourcing? Could your final project be better with crowdsourcing?
   * Del Norte crowdsourcing would include using students throughout the school to gain knowledge and data. My final project could be better with crowdsourcing, as they could input what could be improved, or different features to add. Crowdsourcing helps to reduce bias and make projects better overall by incorporating more features and improvements that please users. Pleasing the users is all that is needed when coding something. Using crowdsourcing to find what users want would be very beneficial for the final project.
 
+# 5.5 Notes
+
+# 5.5 Actions
+1. When you create a GitHub repository it requests a license type. Review the license types in relationship to this Tech Talk and make some notes in GitHub pages.
+2. Make a license for your personal and Team project. Document license you picked and why.
+* For the individual project I chose the MIT License. This is a very flexible license that allows others to use the work, as long as it is cited that it came from you. This is the best as it allows others to use the work, which I am fine with, but I still get credit for the work that I have done.
+
+# 5.6 Notes
+
+# 5.6 Actions
