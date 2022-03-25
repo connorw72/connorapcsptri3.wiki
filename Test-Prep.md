@@ -117,8 +117,26 @@
 
 # 5.5 Actions
 1. When you create a GitHub repository it requests a license type. Review the license types in relationship to this Tech Talk and make some notes in GitHub pages.
+* GNU APGLv3
+  * Copyrights and notice from the license are preserved
+  * The source code of any modified versions must be available
+  * Source disclosed, good for most uses
+* GNU GPLv3
+  * Makes available source code for licensed work
+  * Privates close source versions
+* GNU LGPLv3
+  * Makes available source code from same license
+* Mozilla Public License 2.0
+  * Larger work can ignore this license, but from the same file
+* Apache License 2.0
+  * Require preservation of copyright and license notices
+* MIT License
+  * Short and simple license that allows use of work
+* Boost Software License
+  * Simple that only requires notice for source distribution
 2. Make a license for your personal and Team project. Document license you picked and why.
 * For the individual project I chose the MIT License. This is a very flexible license that allows others to use the work, as long as it is cited that it came from you. This is the best as it allows others to use the work, which I am fine with, but I still get credit for the work that I have done.
+* For the team project the owners are leaning towards the GNU GPLv3 license. This way, everything can be used but the closed source versions will be kept private. This is good for the club and what the club owner wants.
 
 # 5.6 Notes
 * Personally Identifiable information (PII): Information specific 
@@ -146,3 +164,15 @@ to individual
 
 
 # 5.6 Actions
+1. Describe PII you have seen on project in CompSci Principles.
+* PII that I have seen on project in CS Principles are things like email, phone number, and name. When we first started working with CRUD and database people were prompted to input this information, which was PII.
+2. What are your feelings about PII and your exposure?
+* I am worried about PII and my exposure because I am sure that at least some of my information is out there somewhere. However, there is not much I can do about the past and simply must work in the future to hide my PII.
+3. Describe good and bad passwords? What is another step that is used to assist in authentication.
+* A good password is something that is not always used and includes a variety of characters. Bad passwords are ones that someone constantly uses and is very plain and short. Another step that is used to assist authentication is two step, which makes you go to another app or account and confirm that it is you.
+4. Try to describe Symmetric and Asymmetric encryption.
+* Symmetric encryption uses the same key to encrypt and decrypt, while asymmetric uses a public key to encrypt data, and private to decrypt. Symmetrical makes it easy to use.
+5. Provide and example of encryption we used in deployment.
+In deployment, a website is put out into the internet. With HTTPS there comes encryption as there are some security layers that come with using it.
+6. Describe a phishing scheme you have learned about the hard way. Describe some other phishing techniques.
+Personally, I do not believe that I have learned about any phishing schemes the hard way. My dad has once, and I had to tell him that it was a fake email after he showed me it. Some phishing techniques include emails claiming to be a company that you associate with asking for money.
